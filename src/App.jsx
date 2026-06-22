@@ -1,8 +1,8 @@
 import { BrowserRouter, Routes, Route } from "react-router";
 
-import './assets/css/App.css'
 import DefaultLayout from "./layouts/DefaultLayout";
-import Homepage from "./pages/HomePage";
+import Homepage from "./pages/Homepage";
+import ProjectDetailPage from "./pages/ProjectDetailPage";
 
 export default function App() {
 
@@ -11,6 +11,7 @@ export default function App() {
       <Routes>
         <Route Component={DefaultLayout}>
           <Route path="/" element={<Homepage />} />
+          <Route path="/projects/:id" element={<ProjectDetailPage />} />
         </Route>
       </Routes>
     </BrowserRouter>

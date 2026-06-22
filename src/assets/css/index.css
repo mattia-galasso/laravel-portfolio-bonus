@@ -1,0 +1,13 @@
+.logo_mg {
+    width: 5rem;
+}
+
+#projectCard {
+    padding-top: 1rem;
+    height: 15rem;
+    cursor: pointer;
+}
+
+#projectCard:hover {
+    translate: 0 -2%;
+}
