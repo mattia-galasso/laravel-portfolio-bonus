@@ -7,7 +7,7 @@ export default function ProjectDetail({project}) {
                 <small className="h4 text-primary">Project Name</small>
                 <h2 className="mt-3">{project.name}</h2>
             </div>
-            <div className="my-5 d-flex justify-content-center align-items-center gap-3">
+            <div className="mt-4 mb-5 d-flex justify-content-center align-items-center gap-3">
                 {project.technologies.map((technology) => (
                     <span key={technology.id} className="badge" style={{backgroundColor: technology.color}}>{technology.name}</span>
                 ))
